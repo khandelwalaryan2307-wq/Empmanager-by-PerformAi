@@ -1,0 +1,1387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmpManager - AI Employee Performance Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- PREMIUM NAVBAR -->
+    <nav class="navbar-premium">
+        <div class="container-fluid">
+            <div class="navbar-brand">
+                <i class="fas fa-rocket brand-icon"></i>
+                <span class="brand-text">EmpManager</span>
+            </div>
+            <ul class="nav-menu-premium">
+                <li><a href="index.html" class="nav-link-premium active">Home</a></li>
+                <li><a href="dashboard.html" class="nav-link-premium">Dashboard</a></li>
+                <li><a href="leaderboard.html" class="nav-link-premium">Leaderboard</a></li>
+                <li><a href="rewards.html" class="nav-link-premium">Rewards</a></li>
+                <li><a href="profile.html" class="nav-link-premium">Profile</a></li>
+            </ul>
+            <div class="nav-extras">
+                <button class="theme-toggle">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HORIZONTAL LINKS SECTION - COLORFUL -->
+    <section class="horizontal-links-section">
+        <div class="container-fluid">
+            <h2 class="links-section-title">Explore Our Platform</h2>
+            <p class="links-section-subtitle">Navigate through our powerful features</p>
+            
+            <div class="horizontal-links-grid">
+                <a href="dashboard.html" class="horizontal-link-card link-card-1">
+                    <div class="link-card-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <div class="link-card-content">
+                        <h3>Dashboard</h3>
+                        <p>Track real-time performance metrics and AI-driven insights</p>
+                    </div>
+                    <div class="link-card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </a>
+
+                <a href="leaderboard.html" class="horizontal-link-card link-card-2">
+                    <div class="link-card-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="link-card-content">
+                        <h3>Leaderboard</h3>
+                        <p>View weekly and monthly rankings of top performers</p>
+                    </div>
+                    <div class="link-card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </a>
+
+                <a href="rewards.html" class="horizontal-link-card link-card-3">
+                    <div class="link-card-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <div class="link-card-content">
+                        <h3>Rewards</h3>
+                        <p>Redeem credit points for exclusive vouchers and experiences</p>
+                    </div>
+                    <div class="link-card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </a>
+
+                <a href="profile.html" class="horizontal-link-card link-card-4">
+                    <div class="link-card-icon">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="link-card-content">
+                        <h3>Profile</h3>
+                        <p>View your performance, achievements, and skills</p>
+                    </div>
+                    <div class="link-card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- REAL-TIME ANALYTICS SECTION -->
+    <section class="realtime-analytics-section">
+        <div class="container-fluid">
+            <div class="section-header">
+                <div class="section-label">Live Data</div>
+                <h2>Real-Time Analytics</h2>
+                <p>Monitor employee performance with live, up-to-the-second insights</p>
+            </div>
+
+            <div class="analytics-grid">
+                <div class="analytics-card analytics-card-1">
+                    <div class="analytics-header">
+                        <h3>Live Performance Score</h3>
+                        <span class="live-badge"><i class="fas fa-circle"></i> Live</span>
+                    </div>
+                    <div class="analytics-content">
+                        <div class="big-number">87.5</div>
+                        <div class="analytics-subtext">Company Average</div>
+                        <div class="progress-container">
+                            <div class="progress-bar-live">
+                                <div class="progress-fill" style="width: 87.5%; background: linear-gradient(90deg, #667eea, #764ba2);"></div>
+                            </div>
+                        </div>
+                        <div class="analytics-stat">↑ <span class="trend-up">+5.2%</span> from last week</div>
+                    </div>
+                </div>
+
+                <div class="analytics-card analytics-card-2">
+                    <div class="analytics-header">
+                        <h3>Active Employees</h3>
+                        <span class="live-badge"><i class="fas fa-circle"></i> Live</span>
+                    </div>
+                    <div class="analytics-content">
+                        <div class="big-number">142</div>
+                        <div class="analytics-subtext">Out of 150 employees</div>
+                        <div class="progress-container">
+                            <div class="progress-bar-live">
+                                <div class="progress-fill" style="width: 94.6%; background: linear-gradient(90deg, #f093fb, #f5576c);"></div>
+                            </div>
+                        </div>
+                        <div class="analytics-stat">📈 <span class="trend-up">94.6%</span> participation rate</div>
+                    </div>
+                </div>
+
+                <div class="analytics-card analytics-card-3">
+                    <div class="analytics-header">
+                        <h3>Points Earned Today</h3>
+                        <span class="live-badge"><i class="fas fa-circle"></i> Live</span>
+                    </div>
+                    <div class="analytics-content">
+                        <div class="big-number">12.5K</div>
+                        <div class="analytics-subtext">Credit points distributed</div>
+                        <div class="progress-container">
+                            <div class="progress-bar-live">
+                                <div class="progress-fill" style="width: 75%; background: linear-gradient(90deg, #43e97b, #38f9d7);"></div>
+                            </div>
+                        </div>
+                        <div class="analytics-stat">💰 <span class="trend-up">+2.5K</span> vs yesterday</div>
+                    </div>
+                </div>
+
+                <div class="analytics-card analytics-card-4">
+                    <div class="analytics-header">
+                        <h3>Engagement Rate</h3>
+                        <span class="live-badge"><i class="fas fa-circle"></i> Live</span>
+                    </div>
+                    <div class="analytics-content">
+                        <div class="big-number">92%</div>
+                        <div class="analytics-subtext">Employee engagement</div>
+                        <div class="progress-container">
+                            <div class="progress-bar-live">
+                                <div class="progress-fill" style="width: 92%; background: linear-gradient(90deg, #4facfe, #00f2fe);"></div>
+                            </div>
+                        </div>
+                        <div class="analytics-stat">⭐ <span class="trend-up">+8%</span> this month</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LIVE METRICS CHART -->
+            <div class="live-metrics-container">
+                <div class="metrics-header">
+                    <h3>Department Performance Overview</h3>
+                    <span class="update-time">Last updated: 2 seconds ago</span>
+                </div>
+                <div class="metrics-bars">
+                    <div class="metric-bar-item">
+                        <div class="metric-label">
+                            <span class="dept-name">Sales</span>
+                            <span class="metric-value">94%</span>
+                        </div>
+                        <div class="metric-bar">
+                            <div class="metric-fill" style="width: 94%; background: linear-gradient(90deg, #667eea, #764ba2);"></div>
+                        </div>
+                    </div>
+
+                    <div class="metric-bar-item">
+                        <div class="metric-label">
+                            <span class="dept-name">Marketing</span>
+                            <span class="metric-value">88%</span>
+                        </div>
+                        <div class="metric-bar">
+                            <div class="metric-fill" style="width: 88%; background: linear-gradient(90deg, #f093fb, #f5576c);"></div>
+                        </div>
+                    </div>
+
+                    <div class="metric-bar-item">
+                        <div class="metric-label">
+                            <span class="dept-name">IT</span>
+                            <span class="metric-value">91%</span>
+                        </div>
+                        <div class="metric-bar">
+                            <div class="metric-fill" style="width: 91%; background: linear-gradient(90deg, #43e97b, #38f9d7);"></div>
+                        </div>
+                    </div>
+
+                    <div class="metric-bar-item">
+                        <div class="metric-label">
+                            <span class="dept-name">Finance</span>
+                            <span class="metric-value">86%</span>
+                        </div>
+                        <div class="metric-bar">
+                            <div class="metric-fill" style="width: 86%; background: linear-gradient(90deg, #4facfe, #00f2fe);"></div>
+                        </div>
+                    </div>
+
+                    <div class="metric-bar-item">
+                        <div class="metric-label">
+                            <span class="dept-name">HR</span>
+                            <span class="metric-value">89%</span>
+                        </div>
+                        <div class="metric-bar">
+                            <div class="metric-fill" style="width: 89%; background: linear-gradient(90deg, #fa709a, #fee140);"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXCLUSIVE REWARDS SECTION -->
+    <section class="exclusive-rewards-section">
+        <div class="container-fluid">
+            <div class="section-header">
+                <div class="section-label">Reward Center</div>
+                <h2>Exclusive Rewards</h2>
+                <p>Premium rewards available for top performers</p>
+            </div>
+
+            <div class="rewards-showcase-grid">
+                <div class="reward-showcase-card showcase-1">
+                    <div class="reward-tag">Most Popular</div>
+                    <div class="reward-showcase-image" style="background: linear-gradient(135deg, #FF9F43, #EE5A6F);">
+                        <div class="reward-brand">AMAZON</div>
+                        <i class="fab fa-amazon"></i>
+                    </div>
+                    <div class="reward-showcase-content">
+                        <h3>Amazon Gift Card</h3>
+                        <p class="reward-desc">$50 Shopping Voucher</p>
+                        <div class="reward-requirement">
+                            <span class="points-needed">500 Points</span>
+                            <span class="availability">1,247 Available</span>
+                        </div>
+                        <button class="btn btn-sm btn-glow" style="width: 100%; margin-top: 1.5rem;">
+                            Redeem Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="reward-showcase-card showcase-2">
+                    <div class="reward-tag">Premium</div>
+                    <div class="reward-showcase-image" style="background: linear-gradient(135deg, #00704A, #D4AF37);">
+                        <div class="reward-brand">STARBUCKS</div>
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <div class="reward-showcase-content">
+                        <h3>Starbucks Card</h3>
+                        <p class="reward-desc">$25 Coffee Voucher</p>
+                        <div class="reward-requirement">
+                            <span class="points-needed">300 Points</span>
+                            <span class="availability">856 Available</span>
+                        </div>
+                        <button class="btn btn-sm btn-glow" style="width: 100%; margin-top: 1.5rem;">
+                            Redeem Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="reward-showcase-card showcase-3">
+                    <div class="reward-tag">Luxury</div>
+                    <div class="reward-showcase-image" style="background: linear-gradient(135deg, #221F1F, #E50914);">
+                        <div class="reward-brand">NETFLIX</div>
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="reward-showcase-content">
+                        <h3>Netflix Premium</h3>
+                        <p class="reward-desc">1 Month Subscription</p>
+                        <div class="reward-requirement">
+                            <span class="points-needed">400 Points</span>
+                            <span class="availability">523 Available</span>
+                        </div>
+                        <button class="btn btn-sm btn-glow" style="width: 100%; margin-top: 1.5rem;">
+                            Redeem Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="reward-showcase-card showcase-4">
+                    <div class="reward-tag">Exclusive</div>
+                    <div class="reward-showcase-image" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <div class="reward-brand">SPA & WELLNESS</div>
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <div class="reward-showcase-content">
+                        <h3>Premium Spa Day</h3>
+                        <p class="reward-desc">Full Day Wellness Experience</p>
+                        <div class="reward-requirement">
+                            <span class="points-needed">800 Points</span>
+                            <span class="availability">145 Available</span>
+                        </div>
+                        <button class="btn btn-sm btn-glow" style="width: 100%; margin-top: 1.5rem;">
+                            Redeem Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="reward-showcase-card showcase-5">
+                    <div class="reward-tag">Adventure</div>
+                    <div class="reward-showcase-image" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <div class="reward-brand">DINNER</div>
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="reward-showcase-content">
+                        <h3>5-Star Dinner</h3>
+                        <p class="reward-desc">Premium Restaurant Experience</p>
+                        <div class="reward-requirement">
+                            <span class="points-needed">1,200 Points</span>
+                            <span class="availability">89 Available</span>
+                        </div>
+                        <button class="btn btn-sm btn-glow" style="width: 100%; margin-top: 1.5rem;">
+                            Redeem Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="reward-showcase-card showcase-6">
+                    <div class="reward-tag">Elite</div>
+                    <div class="reward-showcase-image" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                        <div class="reward-brand">ADVENTURE</div>
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <div class="reward-showcase-content">
+                        <h3>Weekend Getaway</h3>
+                        <p class="reward-desc">2-Day Resort Experience</p>
+                        <div class="reward-requirement">
+                            <span class="points-needed">1,500 Points</span>
+                            <span class="availability">67 Available</span>
+                        </div>
+                        <button class="btn btn-sm btn-glow" style="width: 100%; margin-top: 1.5rem;">
+                            Redeem Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rewards-cta">
+                <h3>Explore All Rewards</h3>
+                <p>Browse our complete catalog of exclusive rewards and benefits</p>
+                <a href="rewards.html" class="btn btn-gradient btn-lg">
+                    <i class="fas fa-gift"></i> View Full Marketplace
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION - PREMIUM CARDS -->
+    <section class="features-premium">
+        <div class="container-fluid">
+            <div class="section-header">
+                <div class="section-label">Core Features</div>
+                <h2>Powerful Capabilities</h2>
+                <p>Everything you need for world-class team management</p>
+            </div>
+            
+            <div class="features-grid-premium">
+                <div class="feature-box-premium">
+                    <div class="feature-bg-gradient gradient-1"></div>
+                    <div class="feature-content">
+                        <div class="feature-icon-box gradient-1">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>AI Intelligence</h3>
+                        <p>Advanced machine learning algorithms analyze performance patterns in real-time</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="feature-box-premium">
+                    <div class="feature-bg-gradient gradient-2"></div>
+                    <div class="feature-content">
+                        <div class="feature-icon-box gradient-2">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <h3>Deep Analytics</h3>
+                        <p>Comprehensive insights and reports with stunning visual representations</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="feature-box-premium">
+                    <div class="feature-bg-gradient gradient-3"></div>
+                    <div class="feature-content">
+                        <div class="feature-icon-box gradient-3">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Team Collaboration</h3>
+                        <p>Foster healthy competition with transparent leaderboards and metrics</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="feature-box-premium">
+                    <div class="feature-bg-gradient gradient-4"></div>
+                    <div class="feature-content">
+                        <div class="feature-icon-box gradient-4">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Rewards Program</h3>
+                        <p>Motivate teams with exclusive rewards and customizable credit points</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="feature-box-premium">
+                    <div class="feature-bg-gradient gradient-5"></div>
+                    <div class="feature-content">
+                        <div class="feature-icon-box gradient-5">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Real-time Updates</h3>
+                        <p>Live performance tracking with instant notifications and alerts</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="feature-box-premium">
+                    <div class="feature-bg-gradient gradient-6"></div>
+                    <div class="feature-content">
+                        <div class="feature-icon-box gradient-6">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Enterprise Security</h3>
+                        <p>Bank-level security and compliance to protect your sensitive data</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS - TIMELINE -->
+    <section class="timeline-section">
+        <div class="container-fluid">
+            <div class="section-header">
+                <div class="section-label">Process</div>
+                <h2>4-Step Process</h2>
+                <p>Simple workflow to boost your team performance</p>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-item timeline-item-1">
+                    <div class="timeline-number">01</div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4><i class="fas fa-eye"></i> Monitor</h4>
+                        <p>AI continuously monitors employee activities and performance metrics</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-item-2">
+                    <div class="timeline-number">02</div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4><i class="fas fa-microscope"></i> Analyze</h4>
+                        <p>Advanced algorithms analyze data and generate performance scores</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-item-3">
+                    <div class="timeline-number">03</div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4><i class="fas fa-crown"></i> Rank</h4>
+                        <p>Top performers are ranked on leaderboards weekly and monthly</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-item-4">
+                    <div class="timeline-number">04</div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4><i class="fas fa-gift"></i> Reward</h4>
+                        <p>Employees earn credit points and redeem exclusive rewards</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION - GLASSMORPHISM -->
+    <section class="stats-premium">
+        <div class="container-fluid">
+            <div class="stats-grid">
+                <div class="stat-box-premium glass">
+                    <div class="stat-icon">📊</div>
+                    <h3 class="stat-number">500+</h3>
+                    <p class="stat-label">Companies Trusting Us</p>
+                </div>
+                <div class="stat-box-premium glass">
+                    <div class="stat-icon">👥</div>
+                    <h3 class="stat-number">50K+</h3>
+                    <p class="stat-label">Active Employees</p>
+                </div>
+                <div class="stat-box-premium glass">
+                    <div class="stat-icon">💰</div>
+                    <h3 class="stat-number">2.5M+</h3>
+                    <p class="stat-label">Points Distributed</p>
+                </div>
+                <div class="stat-box-premium glass">
+                    <div class="stat-icon">⭐</div>
+                    <h3 class="stat-number">98%</h3>
+                    <p class="stat-label">Satisfaction Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials-section">
+        <div class="container-fluid">
+            <div class="section-header">
+                <div class="section-label">Success Stories</div>
+                <h2>Loved by Industry Leaders</h2>
+                <p>See what companies say about EmpManager</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="verified-badge">✓ Verified</span>
+                    </div>
+                    <p class="testimonial-text">
+                        "EmpManager transformed how we recognize and reward our team. Productivity increased by 40% in just 3 months!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">SJ</div>
+                        <div>
+                            <h5>Sarah Johnson</h5>
+                            <p>HR Manager, TechCorp Inc</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="verified-badge">✓ Verified</span>
+                    </div>
+                    <p class="testimonial-text">
+                        "The AI-driven insights have been invaluable. We can now make data-driven decisions about employee development."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">MC</div>
+                        <div>
+                            <h5>Michael Chen</h5>
+                            <p>Operations Director, StartupXYZ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="verified-badge">✓ Verified</span>
+                    </div>
+                    <p class="testimonial-text">
+                        "Best investment we made. Employee engagement scores went through the roof. Highly recommended!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">EW</div>
+                        <div>
+                            <h5>Emma Williams</h5>
+                            <p>CEO, Global Solutions Inc</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing-section">
+        <div class="container-fluid">
+            <div class="section-header">
+                <div class="section-label">Pricing</div>
+                <h2>Simple, Transparent Plans</h2>
+                <p>Choose the perfect plan for your team</p>
+            </div>
+
+            <div class="pricing-toggle">
+                <span>Monthly</span>
+                <div class="toggle-switch">
+                    <input type="checkbox" id="billing-toggle">
+                    <label for="billing-toggle"></label>
+                </div>
+                <span>Annual <span class="save-badge">Save 20%</span></span>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h4>Starter</h4>
+                        <span class="badge">Popular</span>
+                    </div>
+                    <div class="pricing-body">
+                        <p class="price"><span>$</span>29<span>/month</span></p>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Up to 50 Employees</li>
+                            <li><i class="fas fa-check"></i> Basic Analytics</li>
+                            <li><i class="fas fa-check"></i> Monthly Leaderboards</li>
+                            <li><i class="fas fa-times opacity-50"></i> Advanced Reports</li>
+                            <li><i class="fas fa-times opacity-50"></i> Priority Support</li>
+                        </ul>
+                        <button class="btn btn-full">Get Started</button>
+                    </div>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <div class="pricing-header">
+                        <h4>Professional</h4>
+                        <span class="badge gradient-badge">Best Value</span>
+                    </div>
+                    <div class="pricing-body">
+                        <p class="price"><span>$</span>79<span>/month</span></p>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Up to 500 Employees</li>
+                            <li><i class="fas fa-check"></i> Advanced Analytics</li>
+                            <li><i class="fas fa-check"></i> Weekly/Monthly Leaderboards</li>
+                            <li><i class="fas fa-check"></i> Advanced Reports</li>
+                            <li><i class="fas fa-times opacity-50"></i> Priority Support</li>
+                        </ul>
+                        <button class="btn btn-gradient btn-full">Get Started</button>
+                    </div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h4>Enterprise</h4>
+                        <span class="badge">Custom</span>
+                    </div>
+                    <div class="pricing-body">
+                        <p class="price"><span>Custom</span></p>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Unlimited Employees</li>
+                            <li><i class="fas fa-check"></i> Full AI Intelligence</li>
+                            <li><i class="fas fa-check"></i> Real-time Analytics</li>
+                            <li><i class="fas fa-check"></i> Advanced Reports</li>
+                            <li><i class="fas fa-check"></i> 24/7 Priority Support</li>
+                        </ul>
+                        <button class="btn btn-outline-dark btn-full">Contact Us</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section">
+        <div class="container-fluid">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about EmpManager</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How does the AI evaluate performance?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our AI analyzes multiple metrics including productivity, collaboration, quality of work, and problem-solving abilities using advanced machine learning algorithms trained on industry best practices.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Is my data secure?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We use bank-level encryption (256-bit SSL), regular security audits, and comply with GDPR, CCPA, and other data protection regulations. Your data is always protected.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Can I customize the reward system?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! You can customize reward categories, point values, redemption options, and more based on your company's unique needs and culture.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How long does setup take?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Most companies are up and running in less than 1 hour. Our dedicated onboarding team will guide you through the entire process step by step.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Do you offer integrations?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We integrate with popular tools like Slack, Microsoft Teams, Google Workspace, and many HR management systems for seamless workflow.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>What's your support like?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer 24/7 email support, live chat during business hours, and dedicated account managers for enterprise clients. We're here to help!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta-premium">
+        <div class="container-fluid">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Team?</h2>
+                <p>Start tracking and rewarding employee performance today</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-lg btn-glow">
+                        <i class="fas fa-rocket"></i> Start Free Trial
+                    </button>
+                    <button class="btn btn-lg btn-outline">
+                        <i class="fas fa-calendar"></i> Schedule Demo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-premium">
+        <div class="container-fluid">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h5>EmpManager</h5>
+                    <p>AI-powered employee performance management platform</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h5>Product</h5>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Roadmap</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h5>Company</h5>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h5>Legal</h5>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookies</a></li>
+                        <li><a href="#">Compliance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h5>Newsletter</h5>
+                    <p>Get the latest updates</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 EmpManager. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        /* HORIZONTAL LINKS SECTION */
+        .horizontal-links-section {
+            padding: 100px 40px;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(245, 87, 108, 0.05) 100%);
+        }
+
+        .links-section-title {
+            font-size: 3.5rem;
+            font-weight: 950;
+            text-align: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f5576c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.8rem;
+        }
+
+        .links-section-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 1.2rem;
+            margin-bottom: 4rem;
+        }
+
+        .horizontal-links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .horizontal-link-card {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            padding: 2.5rem;
+            border-radius: 20px;
+            background: white;
+            border: 2px solid transparent;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            text-decoration: none;
+            color: inherit;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .horizontal-link-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+
+        .link-card-2::before {
+            background: linear-gradient(90deg, #f093fb, #f5576c);
+        }
+
+        .link-card-3::before {
+            background: linear-gradient(90deg, #43e97b, #38f9d7);
+        }
+
+        .link-card-4::before {
+            background: linear-gradient(90deg, #4facfe, #00f2fe);
+        }
+
+        .horizontal-link-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            border-color: var(--primary);
+        }
+
+        .link-card-icon {
+            width: 80px;
+            height: 80px;
+            min-width: 80px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: white;
+        }
+
+        .link-card-1 .link-card-icon {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        .link-card-2 .link-card-icon {
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+        }
+
+        .link-card-3 .link-card-icon {
+            background: linear-gradient(135deg, #43e97b, #38f9d7);
+        }
+
+        .link-card-4 .link-card-icon {
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+        }
+
+        .link-card-content {
+            flex: 1;
+        }
+
+        .link-card-content h3 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--text);
+            margin: 0 0 0.5rem 0;
+        }
+
+        .link-card-content p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .link-card-arrow {
+            font-size: 1.8rem;
+            color: var(--text-light);
+            transition: all 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        .horizontal-link-card:hover .link-card-arrow {
+            color: var(--primary);
+            transform: translateX(8px);
+        }
+
+        /* REAL-TIME ANALYTICS SECTION */
+        .realtime-analytics-section {
+            padding: 80px 40px;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.08) 0%, rgba(245, 87, 108, 0.08) 100%);
+        }
+
+        .analytics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .analytics-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            border: 2px solid transparent;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .analytics-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+
+        .analytics-card-2::before {
+            background: linear-gradient(90deg, #f093fb, #f5576c);
+        }
+
+        .analytics-card-3::before {
+            background: linear-gradient(90deg, #43e97b, #38f9d7);
+        }
+
+        .analytics-card-4::before {
+            background: linear-gradient(90deg, #4facfe, #00f2fe);
+        }
+
+        .analytics-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            border-color: var(--primary);
+        }
+
+        .analytics-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .analytics-header h3 {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--text);
+            margin: 0;
+        }
+
+        .live-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: linear-gradient(135deg, rgba(67, 233, 123, 0.2), rgba(56, 249, 215, 0.2));
+            color: #43e97b;
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .live-badge i {
+            font-size: 0.6rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .big-number {
+            font-size: 3rem;
+            font-weight: 950;
+            background: linear-gradient(135deg, #667eea, #f5576c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+
+        .analytics-subtext {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-bottom: 1.2rem;
+            font-weight: 600;
+        }
+
+        .progress-container {
+            margin-bottom: 1.5rem;
+        }
+
+        .progress-bar-live {
+            height: 10px;
+            background: #e8ecf1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(102, 126, 234, 0.4);
+            animation: slideIn 1.5s ease-out;
+        }
+
+        @keyframes slideIn {
+            from { width: 0 !important; }
+        }
+
+        .analytics-stat {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--text-light);
+        }
+
+        .trend-up {
+            color: #43e97b;
+            font-weight: 800;
+        }
+
+        .live-metrics-container {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(102, 126, 234, 0.1);
+        }
+
+        .metrics-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2.5rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .metrics-header h3 {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--text);
+            margin: 0;
+        }
+
+        .update-time {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .metrics-bars {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .metric-bar-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .metric-label {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .dept-name {
+            font-weight: 700;
+            color: var(--text);
+        }
+
+        .metric-value {
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea, #f5576c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .metric-bar {
+            height: 12px;
+            background: #e8ecf1;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .metric-fill {
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        /* EXCLUSIVE REWARDS SECTION */
+        .exclusive-rewards-section {
+            padding: 80px 40px;
+            background: linear-gradient(135deg, rgba(240, 230, 255, 0.5) 0%, rgba(230, 247, 255, 0.5) 100%);
+        }
+
+        .rewards-showcase-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .reward-showcase-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s ease;
+            position: relative;
+            border: 2px solid transparent;
+        }
+
+        .reward-showcase-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            border-color: var(--primary);
+        }
+
+        .reward-tag {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: white;
+            color: var(--primary);
+            padding: 0.5rem 1.2rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            z-index: 10;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .showcase-1 .reward-tag {
+            background: linear-gradient(135deg, #FF9F43, #EE5A6F);
+            color: white;
+        }
+
+        .showcase-2 .reward-tag {
+            background: linear-gradient(135deg, #00704A, #D4AF37);
+            color: white;
+        }
+
+        .showcase-3 .reward-tag {
+            background: linear-gradient(135deg, #221F1F, #E50914);
+            color: white;
+        }
+
+        .reward-showcase-image {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .reward-brand {
+            font-size: 1.1rem;
+            font-weight: 900;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .reward-showcase-image i {
+            font-size: 4rem;
+            color: white;
+            opacity: 0.8;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .reward-showcase-content {
+            padding: 1.8rem;
+        }
+
+        .reward-showcase-content h3 {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--text);
+            margin: 0 0 0.5rem 0;
+        }
+
+        .reward-desc {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .reward-requirement {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #e8ecf1;
+        }
+
+        .points-needed {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.85rem;
+        }
+
+        .availability {
+            color: var(--text-light);
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .rewards-cta {
+            text-align: center;
+            padding: 3rem;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            border: 2px dashed rgba(102, 126, 234, 0.2);
+        }
+
+        .rewards-cta h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--text);
+            margin-bottom: 0.5rem;
+        }
+
+        .rewards-cta p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        @media (max-width: 768px) {
+            .horizontal-links-grid,
+            .analytics-grid,
+            .rewards-showcase-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .links-section-title {
+                font-size: 2.2rem;
+            }
+
+            .horizontal-link-card {
+                padding: 2rem;
+            }
+
+            .link-card-icon {
+                width: 70px;
+                height: 70px;
+                font-size: 2rem;
+            }
+
+            .metrics-bars {
+                gap: 1.5rem;
+            }
+        }
+    </style>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isActive = item.classList.contains('active');
+                
+                document.querySelectorAll('.faq-item').forEach(q => q.classList.remove('active'));
+                
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

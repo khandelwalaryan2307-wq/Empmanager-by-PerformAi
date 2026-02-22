@@ -1,0 +1,504 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rewards - EmpManager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar-premium">
+        <div class="container-fluid">
+            <div class="navbar-brand">
+                <i class="fas fa-rocket brand-icon"></i>
+                <span class="brand-text">EmpManager</span>
+            </div>
+            <ul class="nav-menu-premium">
+                <li><a href="index.html" class="nav-link-premium">Home</a></li>
+                <li><a href="dashboard.html" class="nav-link-premium">Dashboard</a></li>
+                <li><a href="leaderboard.html" class="nav-link-premium">Leaderboard</a></li>
+                <li><a href="rewards.html" class="nav-link-premium active">Rewards</a></li>
+                <li><a href="profile.html" class="nav-link-premium">Profile</a></li>
+            </ul>
+            <div class="nav-extras">
+                <button class="theme-toggle">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main style="padding: 120px 40px 60px; background: linear-gradient(to bottom, #f8f9fa 0%, #f0e6ff 50%, #e6f7ff 100%);">
+        <div class="container-fluid">
+            <div class="page-header">
+                <h1>Rewards Marketplace</h1>
+                <p>Redeem your credit points for exclusive rewards</p>
+            </div>
+
+            <!-- CREDIT BALANCE -->
+            <div class="credit-banner">
+                <div class="credit-content">
+                    <i class="fas fa-coins"></i>
+                    <div>
+                        <p>Your Available Credit Points</p>
+                        <h2>2,450 Points</h2>
+                    </div>
+                </div>
+                <button class="btn btn-gradient">View History</button>
+            </div>
+
+            <!-- FILTER BUTTONS -->
+            <div class="rewards-filter">
+                <button class="filter-btn active" onclick="filterRewards('all')">
+                    <i class="fas fa-th"></i> All Rewards
+                </button>
+                <button class="filter-btn" onclick="filterRewards('vouchers')">
+                    <i class="fas fa-ticket-alt"></i> Vouchers
+                </button>
+                <button class="filter-btn" onclick="filterRewards('experiences')">
+                    <i class="fas fa-star"></i> Experiences
+                </button>
+                <button class="filter-btn" onclick="filterRewards('products')">
+                    <i class="fas fa-box"></i> Products
+                </button>
+            </div>
+
+            <!-- REWARDS GRID -->
+            <div class="rewards-grid" id="rewardsGrid">
+                <!-- VOUCHERS -->
+                <div class="reward-item" data-category="vouchers">
+                    <div class="reward-image" style="background: linear-gradient(135deg, #FF9F43, #EE5A6F);">
+                        <div class="reward-brand">AMAZON</div>
+                        <div class="reward-icon-large"><i class="fab fa-amazon"></i></div>
+                        <span class="reward-category-tag">Voucher</span>
+                    </div>
+                    <div class="reward-content">
+                        <h3>Amazon Gift Card</h3>
+                        <p class="reward-desc">$50 Shopping Card</p>
+                        <div class="reward-footer">
+                            <span class="reward-cost">500 <i class="fas fa-coins"></i></span>
+                            <button class="btn btn-sm btn-glow" onclick="redeemReward(this)">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-item" data-category="vouchers">
+                    <div class="reward-image" style="background: linear-gradient(135deg, #1F2937, #FFB800);">
+                        <div class="reward-brand">FLIPKART</div>
+                        <div class="reward-icon-large" style="color: #FFB800;"><i class="fas fa-shopping-bag"></i></div>
+                        <span class="reward-category-tag">Voucher</span>
+                    </div>
+                    <div class="reward-content">
+                        <h3>Flipkart Voucher</h3>
+                        <p class="reward-desc">₹2000 Shopping Card</p>
+                        <div class="reward-footer">
+                            <span class="reward-cost">450 <i class="fas fa-coins"></i></span>
+                            <button class="btn btn-sm btn-glow" onclick="redeemReward(this)">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-item" data-category="vouchers">
+                    <div class="reward-image" style="background: linear-gradient(135deg, #00704A, #D4AF37);">
+                        <div class="reward-brand">STARBUCKS</div>
+                        <div class="reward-icon-large" style="color: #D4AF37;"><i class="fas fa-coffee"></i></div>
+                        <span class="reward-category-tag">Voucher</span>
+                    </div>
+                    <div class="reward-content">
+                        <h3>Starbucks Card</h3>
+                        <p class="reward-desc">$25 Coffee Voucher</p>
+                        <div class="reward-footer">
+                            <span class="reward-cost">300 <i class="fas fa-coins"></i></span>
+                            <button class="btn btn-sm btn-glow" onclick="redeemReward(this)">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-item" data-category="vouchers">
+                    <div class="reward-image" style="background: linear-gradient(135deg, #221F1F, #E50914);">
+                        <div class="reward-brand">NETFLIX</div>
+                        <div class="reward-icon-large" style="color: #E50914;"><i class="fas fa-play"></i></div>
+                        <span class="reward-category-tag">Voucher</span>
+                    </div>
+                    <div class="reward-content">
+                        <h3>Netflix Subscription</h3>
+                        <p class="reward-desc">1 Month Premium</p>
+                        <div class="reward-footer">
+                            <span class="reward-cost">400 <i class="fas fa-coins"></i></span>
+                            <button class="btn btn-sm btn-glow" onclick="redeemReward(this)">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EXPERIENCES -->
+                <div class="reward-item" data-category="experiences">
+                    <div class="reward-image" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <div class="reward-brand">SPA & WELLNESS</div>
+                        <div class="reward-icon-large"><i class="fas fa-spa"></i></div>
+                        <span class="reward-category-tag">Experience</span>
+                    </div>
+                    <div class="reward-content">
+                        <h3>Spa & Wellness</h3>
+                        <p class="reward-desc">Full Day Experience</p>
+                        <div class="reward-footer">
+                            <span class="reward-cost">800 <i class="fas fa-coins"></i></span>
+                            <button class="btn btn-sm btn-glow" onclick="redeemReward(this)">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-item" data-category="experiences">
+                    <div class="reward-image" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <div class="reward-brand">DINNER</div>
+                        <div class="reward-icon-large"><i class="fas fa-utensils"></i></div>
+                        <span class="reward-category-tag">Experience</span>
+                    </div>
+                    <div class="reward-content">
+                        <h3>Premium Dinner</h3>
+                        <p class="reward-desc">5-Star Restaurant</p>
+                        <div class="reward-footer">
+                            <span class="reward-cost">1,200 <i class="fas fa-coins"></i></span>
+                            <button class="btn btn-sm btn-glow" onclick="redeemReward(this)">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-item" data-category="experiences">
+                    <div class="reward-image" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                        <div class="reward-brand">ADVENTURE</div>
+                        <div class="reward-icon-large"><i class="fas fa-mountain"></i></div>
+                        <span class="reward-category-tag">Experience</span>
+                    </div>
+                    <div class="reward-content">
+                        <h3>Adventure Weekend</h3>
+                        <p class="reward-desc">2-Day Getaway</p>
+                        <div class="reward-footer">
+                            <span class="reward-cost">1,500 <i class="fas fa-coins"></i></span>
+                            <button class="btn btn-sm btn-glow" onclick="redeemReward(this)">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-item" data-category="experiences">
+                    <div class="reward-image" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                        <div class="reward-brand">CONCERT</div>
+                        <div class="reward-icon-large"><i class="fas fa-music"></i></div>
+                        <span class="reward-category-tag">Experience</span>
+                    </div>
+                    <div class="reward-content">
+                        <h3>VIP Concert</h3>
+                        <p class="reward-desc">Premium Tickets</p>
+                        <div class="reward-footer">
+                            <span class="reward-cost">1,000 <i class="fas fa-coins"></i></span>
+                            <button class="btn btn-sm btn-glow" onclick="redeemReward(this)">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTS -->
+                <div class="reward-item" data-category="products">
+                    <div class="reward-image" style="background: linear-gradient(135deg, #2D2D2D, #FF6B35);">
+                        <div class="reward-brand">TECH</div>
+                        <div class="reward-icon-large" style="color: #FF6B35;"><i class="fas fa-headphones"></i></div>
+                        <span class="reward-category-tag">Product</span>
+                    </div>
+                    <div class="reward-content">
+                        <h3>Wireless Earbuds</h3>
+                        <p class="reward-desc">Noise Cancellation</p>
+                        <div class="reward-footer">
+                            <span class="reward-cost">1,100 <i class="fas fa-coins"></i></span>
+                            <button class="btn btn-sm btn-glow" onclick="redeemReward(this)">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-item" data-category="products">
+                    <div class="reward-image" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <div class="reward-brand">WEARABLE</div>
+                        <div class="reward-icon-large"><i class="fas fa-watch"></i></div>
+                        <span class="reward-category-tag">Product</span>
+                    </div>
+                    <div class="reward-content">
+                        <h3>Smartwatch Ultra</h3>
+                        <p class="reward-desc">Fitness Tracking</p>
+                        <div class="reward-footer">
+                            <span class="reward-cost">1,800 <i class="fas fa-coins"></i></span>
+                            <button class="btn btn-sm btn-glow" onclick="redeemReward(this)">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-item" data-category="products">
+                    <div class="reward-image" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <div class="reward-brand">AUDIO</div>
+                        <div class="reward-icon-large"><i class="fas fa-volume-up"></i></div>
+                        <span class="reward-category-tag">Product</span>
+                    </div>
+                    <div class="reward-content">
+                        <h3>Bluetooth Speaker</h3>
+                        <p class="reward-desc">360° Sound</p>
+                        <div class="reward-footer">
+                            <span class="reward-cost">700 <i class="fas fa-coins"></i></span>
+                            <button class="btn btn-sm btn-glow" onclick="redeemReward(this)">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-item" data-category="products">
+                    <div class="reward-image" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                        <div class="reward-brand">GAMING</div>
+                        <div class="reward-icon-large"><i class="fas fa-mouse"></i></div>
+                        <span class="reward-category-tag">Product</span>
+                    </div>
+                    <div class="reward-content">
+                        <h3>Gaming Mouse Pro</h3>
+                        <p class="reward-desc">RGB Customization</p>
+                        <div class="reward-footer">
+                            <span class="reward-cost">600 <i class="fas fa-coins"></i></span>
+                            <button class="btn btn-sm btn-glow" onclick="redeemReward(this)">Redeem</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- REDEMPTION HISTORY -->
+            <div class="history-section">
+                <h2>Your Redemption History</h2>
+                <div class="history-table-wrapper">
+                    <table class="history-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Reward</th>
+                                <th>Points Used</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Feb 20, 2026</td>
+                                <td><strong>Starbucks Gift Card</strong></td>
+                                <td><span class="history-cost">-300</span></td>
+                                <td><span class="status-delivered">✓ Delivered</span></td>
+                            </tr>
+                            <tr>
+                                <td>Feb 15, 2026</td>
+                                <td><strong>Amazon Gift Card</strong></td>
+                                <td><span class="history-cost">-500</span></td>
+                                <td><span class="status-delivered">✓ Delivered</span></td>
+                            </tr>
+                            <tr>
+                                <td>Feb 10, 2026</td>
+                                <td><strong>Netflix Subscription</strong></td>
+                                <td><span class="history-cost">-400</span></td>
+                                <td><span class="status-pending">⏳ Processing</span></td>
+                            </tr>
+                            <tr>
+                                <td>Jan 30, 2026</td>
+                                <td><strong>Flipkart Voucher</strong></td>
+                                <td><span class="history-cost">-450</span></td>
+                                <td><span class="status-delivered">✓ Delivered</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-premium">
+        <div class="container-fluid">
+            <p>&copy; 2026 EmpManager. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        .page-header {
+            margin-bottom: 3rem;
+        }
+
+        .page-header h1 {
+            font-size: 2.8rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #667eea, #f5576c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+
+        .page-header p {
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+
+        .credit-banner {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            color: white;
+            padding: 3rem;
+            border-radius: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 4rem;
+            box-shadow: 0 12px 40px rgba(102, 126, 234, 0.4);
+        }
+
+        .credit-content {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .credit-content i {
+            font-size: 4rem;
+            opacity: 0.9;
+        }
+
+        .credit-content p {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-bottom: 0.5rem;
+        }
+
+        .credit-content h2 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin: 0;
+        }
+
+        .rewards-filter {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 4rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.8rem 1.8rem;
+            background: white;
+            border: 2px solid #e8ecf1;
+            border-radius: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .filter-btn.active {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border-color: transparent;
+            box-shadow: 0 8px 24px rgba(102, 126, 234, 0.4);
+        }
+
+        .rewards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 5rem;
+        }
+
+        .reward-item {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 2px solid transparent;
+        }
+
+        .reward-item:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.16);
+            border-color: var(--primary);
+        }
+
+        .reward-image {
+            position: relative;
+            height: 200px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .reward-brand {
+            font-size: 1.2rem;
+            font-weight: 900;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .reward-icon-large {
+            font-size: 3.5rem;
+            color: white;
+            opacity: 0.8;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .reward-category-tag {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(255, 255, 255, 0.95);
+            color: #1a1a2e;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .reward-content {
+            padding: 1.8rem;
+        }
+
+        .reward-content h3 {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--text);
+            margin-bottom: 0.5rem;
+        }
+
+        .reward-desc {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .reward-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .reward-cost {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-weight: 800;
+            color: var(--primary);
+            font-size: 1.1rem;
+        }
+
+        .btn-sm {
+            padding: 0.6rem 1.4rem;
+            font-size: 

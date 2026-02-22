@@ -1,0 +1,878 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard - EmpManager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar-premium">
+        <div class="container-fluid">
+            <div class="navbar-brand">
+                <i class="fas fa-rocket brand-icon"></i>
+                <span class="brand-text">EmpManager</span>
+            </div>
+            <ul class="nav-menu-premium">
+                <li><a href="index.html" class="nav-link-premium">Home</a></li>
+                <li><a href="dashboard.html" class="nav-link-premium">Dashboard</a></li>
+                <li><a href="leaderboard.html" class="nav-link-premium active">Leaderboard</a></li>
+                <li><a href="rewards.html" class="nav-link-premium">Rewards</a></li>
+                <li><a href="profile.html" class="nav-link-premium">Profile</a></li>
+            </ul>
+            <div class="nav-extras">
+                <button class="theme-toggle">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main style="padding: 120px 40px 60px; background: linear-gradient(to bottom, #f8f9fa 0%, #f0e6ff 50%, #e6f7ff 100%);">
+        <div class="container-fluid">
+            <div class="page-header">
+                <h1>Performance Leaderboard</h1>
+                <p>Top performers competing for excellence</p>
+            </div>
+
+            <!-- TAB SWITCHER -->
+            <div class="tab-switcher">
+                <button class="tab-switch-btn active" onclick="switchTab('weekly')">
+                    <i class="fas fa-fire"></i> Weekly Rankings
+                </button>
+                <button class="tab-switch-btn" onclick="switchTab('monthly')">
+                    <i class="fas fa-calendar"></i> Monthly Rankings
+                </button>
+            </div>
+
+            <!-- WEEKLY TAB -->
+            <div id="weekly-tab" class="tab-content active">
+                <div class="leaderboard-header">
+                    <h2>Top 10 - Weekly (Feb 15-22, 2026)</h2>
+                </div>
+
+                <!-- PODIUM -->
+                <div class="podium-section">
+                    <div class="podium-card podium-2nd">
+                        <div class="podium-rank">2<span>nd</span></div>
+                        <div class="podium-avatar">
+                            <div class="avatar-placeholder" style="background: linear-gradient(135deg, #f093fb, #f5576c);">SJ</div>
+                            <div class="medal-badge">🥈</div>
+                        </div>
+                        <h3>Sarah Johnson</h3>
+                        <p class="podium-score">94.2/100</p>
+                        <p class="podium-points">+450 Points</p>
+                    </div>
+
+                    <div class="podium-card podium-1st">
+                        <div class="podium-rank">1<span>st</span></div>
+                        <div class="podium-avatar">
+                            <div class="avatar-placeholder" style="background: linear-gradient(135deg, #667eea, #764ba2);">JS</div>
+                            <div class="medal-badge">🏆</div>
+                        </div>
+                        <h3>John Smith</h3>
+                        <p class="podium-score">96.8/100</p>
+                        <p class="podium-points">+500 Points</p>
+                    </div>
+
+                    <div class="podium-card podium-3rd">
+                        <div class="podium-rank">3<span>rd</span></div>
+                        <div class="podium-avatar">
+                            <div class="avatar-placeholder" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">ED</div>
+                            <div class="medal-badge">🥉</div>
+                        </div>
+                        <h3>Emily Davis</h3>
+                        <p class="podium-score">92.5/100</p>
+                        <p class="podium-points">+400 Points</p>
+                    </div>
+                </div>
+
+                <!-- LEADERBOARD TABLE -->
+                <div class="leaderboard-table-wrapper">
+                    <table class="leaderboard-table">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Employee</th>
+                                <th>Department</th>
+                                <th>Score</th>
+                                <th>Points</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="rank-badge">1</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">JS</div>
+                                        <span>John Smith</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-sales">Sales</span></td>
+                                <td><span class="score-high">96.8</span></td>
+                                <td><span class="points-badge">+500</span></td>
+                                <td><span class="status-badge status-gold">🏆 Winner</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">2</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">SJ</div>
+                                        <span>Sarah Johnson</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-marketing">Marketing</span></td>
+                                <td><span class="score-high">94.2</span></td>
+                                <td><span class="points-badge">+450</span></td>
+                                <td><span class="status-badge status-silver">🥈 Runner Up</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">3</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">ED</div>
+                                        <span>Emily Davis</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-hr">HR</span></td>
+                                <td><span class="score-high">92.5</span></td>
+                                <td><span class="points-badge">+400</span></td>
+                                <td><span class="status-badge status-bronze">🥉 Third</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">4</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">MB</div>
+                                        <span>Michael Brown</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-it">IT</span></td>
+                                <td><span class="score-medium">91.3</span></td>
+                                <td><span class="points-badge">+350</span></td>
+                                <td><span class="status-badge">⭐ Top 5</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">5</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #fa709a, #fee140);">AW</div>
+                                        <span>Alex Wilson</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-finance">Finance</span></td>
+                                <td><span class="score-medium">89.7</span></td>
+                                <td><span class="points-badge">+300</span></td>
+                                <td><span class="status-badge">⭐ Top 5</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">6</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #ff6348, #ff9500);">JL</div>
+                                        <span>Jessica Lee</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-ops">Operations</span></td>
+                                <td><span class="score-medium">88.9</span></td>
+                                <td><span class="points-badge">+250</span></td>
+                                <td><span class="status-badge">🎯 Top 10</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">7</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">DM</div>
+                                        <span>David Martinez</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-sales">Sales</span></td>
+                                <td><span class="score-medium">87.6</span></td>
+                                <td><span class="points-badge">+200</span></td>
+                                <td><span class="status-badge">🎯 Top 10</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">8</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">LA</div>
+                                        <span>Lisa Anderson</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-marketing">Marketing</span></td>
+                                <td><span class="score-medium">86.8</span></td>
+                                <td><span class="points-badge">+200</span></td>
+                                <td><span class="status-badge">🎯 Top 10</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">9</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">RT</div>
+                                        <span>Robert Taylor</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-it">IT</span></td>
+                                <td><span class="score-low">85.4</span></td>
+                                <td><span class="points-badge">+150</span></td>
+                                <td><span class="status-badge">🎯 Top 10</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">10</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">PW</div>
+                                        <span>Patricia White</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-hr">HR</span></td>
+                                <td><span class="score-low">84.2</span></td>
+                                <td><span class="points-badge">+150</span></td>
+                                <td><span class="status-badge">🎯 Top 10</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- MONTHLY TAB -->
+            <div id="monthly-tab" class="tab-content">
+                <div class="leaderboard-header">
+                    <h2>Top 10 - Monthly (February 2026)</h2>
+                </div>
+
+                <!-- PODIUM -->
+                <div class="podium-section">
+                    <div class="podium-card podium-2nd">
+                        <div class="podium-rank">2<span>nd</span></div>
+                        <div class="podium-avatar">
+                            <div class="avatar-placeholder" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">MB</div>
+                            <div class="medal-badge">🥈</div>
+                        </div>
+                        <h3>Michael Brown</h3>
+                        <p class="podium-score">91.8/100</p>
+                        <p class="podium-points">+1,350 Points</p>
+                    </div>
+
+                    <div class="podium-card podium-1st">
+                        <div class="podium-rank">1<span>st</span></div>
+                        <div class="podium-avatar">
+                            <div class="avatar-placeholder" style="background: linear-gradient(135deg, #f093fb, #f5576c);">SJ</div>
+                            <div class="medal-badge">🏆</div>
+                        </div>
+                        <h3>Sarah Johnson</h3>
+                        <p class="podium-score">93.5/100</p>
+                        <p class="podium-points">+1,500 Points</p>
+                    </div>
+
+                    <div class="podium-card podium-3rd">
+                        <div class="podium-rank">3<span>rd</span></div>
+                        <div class="podium-avatar">
+                            <div class="avatar-placeholder" style="background: linear-gradient(135deg, #667eea, #764ba2);">JS</div>
+                            <div class="medal-badge">🥉</div>
+                        </div>
+                        <h3>John Smith</h3>
+                        <p class="podium-score">90.2/100</p>
+                        <p class="podium-points">+1,200 Points</p>
+                    </div>
+                </div>
+
+                <!-- LEADERBOARD TABLE -->
+                <div class="leaderboard-table-wrapper">
+                    <table class="leaderboard-table">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Employee</th>
+                                <th>Department</th>
+                                <th>Score</th>
+                                <th>Points</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="rank-badge">1</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">SJ</div>
+                                        <span>Sarah Johnson</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-marketing">Marketing</span></td>
+                                <td><span class="score-high">93.5</span></td>
+                                <td><span class="points-badge">+1,500</span></td>
+                                <td><span class="status-badge status-gold">🏆 Winner</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">2</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">MB</div>
+                                        <span>Michael Brown</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-it">IT</span></td>
+                                <td><span class="score-high">91.8</span></td>
+                                <td><span class="points-badge">+1,350</span></td>
+                                <td><span class="status-badge status-silver">🥈 Runner Up</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">3</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">JS</div>
+                                        <span>John Smith</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-sales">Sales</span></td>
+                                <td><span class="score-high">90.2</span></td>
+                                <td><span class="points-badge">+1,200</span></td>
+                                <td><span class="status-badge status-bronze">🥉 Third</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">4</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">ED</div>
+                                        <span>Emily Davis</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-hr">HR</span></td>
+                                <td><span class="score-medium">89.9</span></td>
+                                <td><span class="points-badge">+1,100</span></td>
+                                <td><span class="status-badge">⭐ Top 5</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">5</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #fa709a, #fee140);">AW</div>
+                                        <span>Alex Wilson</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-finance">Finance</span></td>
+                                <td><span class="score-medium">88.7</span></td>
+                                <td><span class="points-badge">+1,000</span></td>
+                                <td><span class="status-badge">⭐ Top 5</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">6</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #ff6348, #ff9500);">JL</div>
+                                        <span>Jessica Lee</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-ops">Operations</span></td>
+                                <td><span class="score-medium">87.5</span></td>
+                                <td><span class="points-badge">+950</span></td>
+                                <td><span class="status-badge">🎯 Top 10</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">7</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">DM</div>
+                                        <span>David Martinez</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-sales">Sales</span></td>
+                                <td><span class="score-medium">86.9</span></td>
+                                <td><span class="points-badge">+900</span></td>
+                                <td><span class="status-badge">🎯 Top 10</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">8</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">LA</div>
+                                        <span>Lisa Anderson</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-marketing">Marketing</span></td>
+                                <td><span class="score-medium">85.8</span></td>
+                                <td><span class="points-badge">+850</span></td>
+                                <td><span class="status-badge">🎯 Top 10</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">9</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">RT</div>
+                                        <span>Robert Taylor</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-it">IT</span></td>
+                                <td><span class="score-low">84.6</span></td>
+                                <td><span class="points-badge">+800</span></td>
+                                <td><span class="status-badge">🎯 Top 10</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">10</span></td>
+                                <td>
+                                    <div class="emp-info">
+                                        <div class="emp-avatar" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">PW</div>
+                                        <span>Patricia White</span>
+                                    </div>
+                                </td>
+                                <td><span class="dept-badge dept-hr">HR</span></td>
+                                <td><span class="score-low">83.4</span></td>
+                                <td><span class="points-badge">+750</span></td>
+                                <td><span class="status-badge">🎯 Top 10</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- INFO SECTION -->
+            <div class="info-card">
+                <h3><i class="fas fa-info-circle"></i> How Rankings Work</h3>
+                <ul>
+                    <li><strong>🏆 Top 3:</strong> Earn exclusive credit points weekly and monthly</li>
+                    <li><strong>📅 Weekly Rankings:</strong> Updated every Sunday at 11:59 PM</li>
+                    <li><strong>📊 Monthly Rankings:</strong> Updated on the last day of each month</li>
+                    <li><strong>🤖 AI Evaluation:</strong> Rankings based on advanced performance metrics</li>
+                    <li><strong>💰 Points:</strong> Redeemable for exclusive rewards in the Rewards section</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-premium">
+        <div class="container-fluid">
+            <p>&copy; 2026 EmpManager. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        .avatar-placeholder {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 900;
+            font-size: 1.5rem;
+            border: 4px solid white;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+        }
+
+        .emp-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 900;
+            font-size: 0.9rem;
+            border: 2px solid #e8ecf1;
+            flex-shrink: 0;
+        }
+
+        .page-header {
+            margin-bottom: 3rem;
+        }
+
+        .page-header h1 {
+            font-size: 2.8rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #667eea, #f5576c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+
+        .page-header p {
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+
+        .tab-switcher {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .tab-switch-btn {
+            padding: 1rem 2rem;
+            background: white;
+            border: 2px solid #e8ecf1;
+            border-radius: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            color: var(--text);
+        }
+
+        .tab-switch-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .tab-switch-btn.active {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border-color: transparent;
+            box-shadow: 0 8px 24px rgba(102, 126, 234, 0.4);
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .leaderboard-header {
+            margin-bottom: 3rem;
+        }
+
+        .leaderboard-header h2 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--text);
+        }
+
+        .podium-section {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-bottom: 4rem;
+            align-items: flex-end;
+        }
+
+        .podium-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border: 2px solid transparent;
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .podium-1st {
+            transform: scale(1.1);
+            background: linear-gradient(135deg, #fff9e6 0%, #fffbf0 100%);
+            border-color: #FFD700;
+            box-shadow: 0 12px 40px rgba(255, 215, 0, 0.4);
+        }
+
+        .podium-2nd {
+            background: linear-gradient(135deg, #f8f9fa 0%, #f0f0f0 100%);
+            border-color: #C0C0C0;
+        }
+
+        .podium-3rd {
+            background: linear-gradient(135deg, #fef3e2 0%, #ffe8cc 100%);
+            border-color: #CD7F32;
+        }
+
+        .podium-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .podium-1st:hover {
+            transform: scale(1.1) translateY(-10px);
+        }
+
+        .podium-rank {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--text);
+            margin-bottom: 1rem;
+        }
+
+        .podium-rank span {
+            font-size: 0.6em;
+            vertical-align: super;
+        }
+
+        .podium-avatar {
+            position: relative;
+            margin: 1rem auto;
+            width: 100px;
+            height: 100px;
+        }
+
+        .medal-badge {
+            position: absolute;
+            bottom: -10px;
+            right: -10px;
+            font-size: 2rem;
+            background: white;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .podium-card h3 {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--text);
+            margin-bottom: 0.5rem;
+        }
+
+        .podium-score {
+            font-size: 1.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea, #f5576c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+
+        .podium-points {
+            background: linear-gradient(135deg, #43e97b, #38f9d7);
+            color: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: 20px;
+            display: inline-block;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .leaderboard-table-wrapper {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e8ecf1;
+            margin-bottom: 2rem;
+        }
+
+        .leaderboard-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .leaderboard-table thead {
+            background: linear-gradient(90deg, #667eea, #764ba2, #f093fb, #f5576c);
+            color: white;
+        }
+
+        .leaderboard-table th {
+            padding: 1.5rem;
+            text-align: left;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-size: 0.9rem;
+        }
+
+        .leaderboard-table td {
+            padding: 1.3rem 1.5rem;
+            border-bottom: 1px solid #e8ecf1;
+        }
+
+        .leaderboard-table tbody tr {
+            transition: all 0.3s ease;
+        }
+
+        .leaderboard-table tbody tr:hover {
+            background: linear-gradient(90deg, rgba(102, 126, 234, 0.05), transparent);
+            transform: scale(1.01);
+        }
+
+        .rank-badge {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 0.9rem;
+        }
+
+        .emp-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .emp-info span {
+            font-weight: 700;
+            color: var(--text);
+        }
+
+        .dept-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: white;
+        }
+
+        .dept-sales { background: linear-gradient(135deg, #667eea, #764ba2); }
+        .dept-marketing { background: linear-gradient(135deg, #f093fb, #f5576c); }
+        .dept-hr { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+        .dept-it { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+        .dept-finance { background: linear-gradient(135deg, #fa709a, #fee140); }
+        .dept-ops { background: linear-gradient(135deg, #ff6348, #ff9500); }
+
+        .score-high {
+            font-weight: 800;
+            color: #43e97b;
+        }
+
+        .score-medium {
+            font-weight: 800;
+            color: #4facfe;
+        }
+
+        .score-low {
+            font-weight: 800;
+            color: #fa709a;
+        }
+
+        .points-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-weight: 700;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            background: #f0e6ff;
+            color: var(--primary);
+        }
+
+        .status-gold {
+            background: linear-gradient(135deg, #fff9e6, #fffbf0);
+            color: #FFD700;
+        }
+
+        .status-silver {
+            background: linear-gradient(135deg, #f8f9fa, #f0f0f0);
+            color: #C0C0C0;
+        }
+
+        .status-bronze {
+            background: linear-gradient(135deg, #fef3e2, #ffe8cc);
+            color: #CD7F32;
+        }
+
+        .info-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            border-left: 5px solid var(--primary);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+        }
+
+        .info-card h3 {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--text);
+            margin-bottom: 1.5rem;
+        }
+
+        .info-card ul {
+            list-style: none;
+        }
+
+        .info-card li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #e8ecf1;
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        .info-card li:last-child {
+            border-bottom: none;
+        }
+
+        .info-card strong {
+            color: var(--text);
+        }
+
+        @media (max-width: 768px) {
+            .podium-section {
+                grid-template-columns: 1fr;
+                align-items: stretch;
+            }
+
+            .podium-1st {
+                transform: scale(1);
+            }
+
+            .podium-1st:hover {
+                transform: translateY(-10px);
+            }
+
+            .leaderboard-table th,
+            .leaderboard-table td {
+                padding: 1rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+
+    <script>
+        function switchTab(tabName) {
+            // Hide all tabs
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+
+            // Remove active class from all buttons
+            document.querySelectorAll('.tab-switch-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Show selected tab
+            document.getElementById(tabName + '-tab').classList.add('active');
+
+            // Add active class to clicked button
+            event.target.classList.add('active');
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
